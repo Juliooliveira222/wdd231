@@ -1,139 +1,99 @@
 <!DOCTYPE html>
-<html lang="br-pt">
+<html lang="pt-BR">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Meu Site</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta property="og:title" content="WDD 231 - Página Inicial">
+  <meta property="og:description"
+    content="Página inicial do curso WDD 231 com informações, projetos futuros e habilidades adquiridas em classes anteriores.">
+  <meta property="og:image" content="https://juliooliveira222.github.io/wdd231/camara/imagens/perfil.jpg">
+  <meta property="og:url" content="https://juliooliveira222.github.io/wdd231/camara/index.html">
 
-    <link rel="stylesheet" href="estilos/normalize.css">
-    <link rel="stylesheet" href="estilos/tela-pequena.css">
-    <link rel="stylesheet" href="estilos/tela-grande.css">
+  <title>WDD 231 - Página Inicial</title>
+  <meta name="description"
+    content="Página inicial WDD 231 com informações sobre o curso e projetos futuros, mostrando habilidades adquiridas em classes anteriores">
+  <meta name="author" content="Júlio Oliveira">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="estilos/normalize.css">
+  <link rel="stylesheet" href="estilos/telas-pequenas.css">
+  <link rel="stylesheet" href="estilos/telas-grandes.css">
 
-    <meta name="twitter:url" content="https://www.microsoft.com/pt-br">
-    <meta name="twitter:title" content="Microsoft – AI, Cloud, Productivity, Computing, Gaming &amp; Apps">
-    <meta name="twitter:description" content="Explore Microsoft products and services and support for your home or business. Shop Microsoft 365, Copilot, Teams, Xbox, Windows, Azure, Surface and more.">
-    <meta name="twitter:card" content="summary">
-
-    <link rel="icon" href="imagens/favicon.ico" type="image/x-icon">
-
+  <script src="scripts/navegacao.js" defer></script>
+  <script src="scripts/data.js" defer></script>
+  <script src="scripts/curso.js" defer></script>
 </head>
+
 <body>
+  <header>
+    <img class="site-logo" src="imagens/logo.svg" alt="Logo BS </>">
+    <span>Júlio Oliveira | WDD 231</span>
+    <button id="menu" aria-label="Abrir menu">☰</button>
+  </header>
 
-    <header>
-        <img src="imagens/casa.svg" alt="logo do site" width="512" height="512">
-        <span>Meu Site</span>
-        <button id="ham-btn" class="hamburger"></button>
-    </header>
+  <nav>
+    <a href="index.html">Página Inicial</a>
+    <a href="camara/index.html">Projeto da Câmara</a>
+    <a href="final/index.html">Projeto Final</a>
+  </nav>
 
-    <nav id="nav-bar" class="navegacao">
-        <ul>
-            <li ><a href="#">Notícias e Eventos</a></li>
-            <li class="atual"><a href="#">Templos Dedicados</a></li>
-            <li><a href="#">Templos Anunciados</a></li>
-        </ul>
-    </nav>
-    <main>
-       <h1>Templos dos Santos dos Últimos Dias</h1>
+  <main>
+    <h1>WDD 231</h1>
 
-<section>
-	Este exemplo usa um modelo de grade onde as colunas se repetem usando CSS auto-fit e uma recomendação minmax. Ajuste manualmente a largura da tela para ver o efeito e revise o seletor CSS .grade para especificações.
-</section>
+    <section class="sobre">
+      <h2>Sobre Mim</h2>
+      <div class="sobre-texto">
+        <p>Olá! Meu nome é Júlio Oliveira Batista de Jesus, sou natural de Estância,Sergipe, e atualmente moro em Caçapava-SP.
+          <br><br>
+          Sou casado com Joana Dart a mais de 11 anos, amo minha esposa ela é muito especial para mim.
+          <br><br>
+          Sou Mecânico de Aeronaves na Empresa Embraer e atualmente estou cursando Desenvolvimento de Software pela BYU-Idaho.
+         
+          <br><br>
+          Sou membro de A Igreja de Jesus Cristo dos Santos dos Últimos Dias, me batizei dia 22 de Agosto de 2015 
+		  dia muito especial para mim que inclusive foi meu casamento.
+        </p>
+      </div>
+    </section>
 
-<div class="grid">
-	<section>
-		<h2>São Paulo Brasil</h2>
-		<p>Batismo; Investidura Preparatória; Investidura; Selamento;</p>
-		<a href="https://www.churchofjesuschrist.org/temples/details/sao-paulo-brazil-temple?lang=por" target="_blank">
-			<img src="https://content.churchofjesuschrist.org/templesldsorg/bc/Temples/photo-galleries/sao-paulo-brazil/800x500/sao-paulo-brazil-temple-lds-246609-wallpaper.jpg" alt="Templo de São Paulo Brasil">
-		</a>
-	</section>
+    <section class="foto">
+      <h2>Foto do Estudante</h2>
+      <img src="imagens/perfil.svg" alt="Foto do Júlio Oliveira" loading="lazy" width="1254"
+        height="1254">
+    </section>
 
-	<section>
-		<h2>Recife Brasil</h2>
-		<p>Casa Aberta; Batismo; Investidura; Selamento ao Vivo;</p>
-		<a href="https://www.churchofjesuschrist.org/temples/details/recife-brazil-temple?lang=por" target="_blank">
-			<img src="https://content.churchofjesuschrist.org/templesldsorg/bc/Temples/photo-galleries/recife-brazil/800x500/recife-brazil-temple-lds-700211-wallpaper.jpg" alt="Templo de Recife Brasil"></a>
-	</section>
+    <section class="cursos">
+      <h2>Cursos de Certificado Web e Computação</h2>
 
-	<section>
-		<h2>Porto Alegre Brasil</h2>
-		<p>Casa Aberta; Dedicação; Batismo; Investidura Preparatória; Investidura; Terrenos</p>
-		<a href="https://www.churchofjesuschrist.org/temples/details/porto-alegre-brazil-temple?lang=por" target="_blank">
-			<img src="https://content.churchofjesuschrist.org/templesldsorg/bc/Temples/photo-galleries/porto-alegre-brazil/800x500/puerto-alegre-brazil-temple-lds-1027294-wallpaper.jpg" alt="Templo de Porto Alegre Brasil">
-		</a>
-	</section>
+      <div class="filtros">
+        <button id="todos">Todos</button>
+        <button id="cse">CSE</button>
+        <button id="wdd">WDD</button>
+      </div>
 
-	<section>
-		<h2>Campinas Brasil</h2>
-		<p>Investidura; Selamento de Família;</p>
-		<a href="https://www.churchofjesuschrist.org/temples/details/campinas-brazil-temple?lang=por" target="_blank">
-			<img src="https://content.churchofjesuschrist.org/templesldsorg/bc/Temples/photo-galleries/campinas-brazil/800x500/campinas-brazil-temple-1030031-wallpaper.jpg" alt="Templo de Campinas Brasil">
-		</a>
-	</section>
+      <div id="cursos-lista">
+        <!-- O JS vai preencher aqui automaticamente -->
+      </div>
 
-	<section>
-		<h2>Curitiba Brasil</h2>
-		<p>Investidura; Selamento;</p>
-		<a href="https://www.churchofjesuschrist.org/temples/details/curitiba-brazil-temple?lang=por" target="_blank">
-			<img src="https://content.churchofjesuschrist.org/templesldsorg/bc/Temples/photo-galleries/curitiba-brazil/800x800/curitiba-brazil-temple-lds-852263-wallpaper.jpg" alt="Templo de Curitiba Brasil">
-		</a>
-	</section>
+      <p id="total-creditos"></p>
+    </section>
+  </main>
+  <dialog id="infos-do-curso"></dialog>
 
-	<section>
-		<h2>Manaus Brasil</h2>
-		<p>Batismo; Investidura Preparatória; Investidura; Selamento;</p>
-		<a href="https://www.churchofjesuschrist.org/temples/details/manaus-brazil-temple?lang=por" target="_blank">
-			<img src="https://content.churchofjesuschrist.org/templesldsorg/bc/Temples/photo-galleries/manaus-brazil/800x500/lds-temple-manaus-brazil-1085299-wallpaper.jpg" alt="Templo de Manaus Brasil">
-		</a>
-	</section>
-
-	<section>
-		<h2>Fortaleza Brasil</h2>
-		<p>Casa Aberta; Batismo; Investidura;</p>
-		<a href="https://www.churchofjesuschrist.org/temples/details/fortaleza-brazil-temple?lang=por" target="_blank">
-			<img src="https://content.churchofjesuschrist.org/templesldsorg/bc/Temples/photo-galleries/fortaleza-brazil/800x500/1-Fortaleza-Temple-Photo-2233938.jpg" alt="Templo de Fortaleza Brasil">
-		</a>
-	</section>
-
-	<section>
-		<h2>Rio de Janeiro Brasil</h2>
-		<p>Investidura; Selamento ao Vivo;</p>
-		<a href="https://www.churchofjesuschrist.org/temples/details/rio-de-janeiro-brazil-temple?lang=por" target="_blank">
-			<img src="https://content.churchofjesuschrist.org/templesldsorg/bc/Temples/photo-galleries/rio-de-janeiro-brazil/800x500/6-743652dbbf1ab19966da7eb3c7570d08cfc3ab8b.jpeg" alt="Templo de Fortaleza Brasil">
-		</a>
-	</section>
-
-	<section>
-		<h2>Brasília Brasil</h2>
-		<p>Investidura; Selamento;</p>
-		<a href="https://www.churchofjesuschrist.org/temples/details/brasilia-brazil-temple?lang=por" target="_blank">
-			<img src="https://www.churchofjesuschrist.org/imgs/95f3f3abdd4811ed920ceeeeac1e15db91037802/full/1280%2C/0/default" alt="Templo de Brasília Brasil">
-		</a>
-	</section>
-
-	<section>
-		<h2>Belém Brasil</h2>
-		<p>Batismo; Investidura Preparatória; Investidura; Selamento; Selamento ao Vivo;</p>
-		<a href="https://www.churchofjesuschrist.org/temples/details/belem-brazil-temple?lang=por" target="_blank">
-			<img src="https://content.churchofjesuschrist.org/templesldsorg/bc/Temples/photo-galleries/belem-brazil/800x500/belem_brazil_temple_exterior2.jpg" alt="Templo de Belem Brasil">
-		</a>
-	</section>
-
-</div>
-
-    </main>
-    <footer>
-        <div class="social">
-            <a href="https://github.com" target="_blank"><img src="imagens/github.svg" alt="GitHub" width="16" height="16"></a>
-            <a href="https://facebook.com" target="_blank"><img src="imagens/facebook.svg" alt="Facebook" width="16" height="16"></a>
-            <a href="https://x.com/" target="_blank"><img src="imagens/twitter-x.svg" alt="Twitter X" width="16" height="16"></a>
-            <a href="https://instagram.com" target="_blank"><img src="imagens/instagram.svg" alt="Instagram" width="16" height="16"></a>
-            <a href="https://linkedin.com" target="_blank"><img src="imagens/linkedin.svg" alt="LinkedIn" width="16" height="16"></a>
-        </div>
-        <p>Simbólo de Direitos Autorais e Ano atual</p>
-        <p>Última Alteração</p>
-    </footer>
-    <script src="script/navegacao.js" defer></script>
-
+  <footer>
+    <div class="social">
+      <a href="https://github.com/Juliooliveira222" target="_blank"><img src="imagens/github.svg" alt="GitHub"></a>
+      <a href="https://linkedin.com/in/júlio-oliveira-358567167" target="_blank"><img src="imagens/linkedin.svg"
+          alt="LinkedIn"></a>
+      <a href="https://facebook.com" target="_blank"><img src="imagens/facebook.svg"
+          alt="Facebook"></a>
+    </div>
+    <p>&copy; <span id="anoAtual"></span> Júlio Oliveira Batista de Jesus - Caçapava-SP, Brasil</p>
+    <p id="ultimaModificacao"></p>
+  </footer>
 </body>
+
 </html>
