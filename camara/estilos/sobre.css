@@ -154,27 +154,28 @@ section {
     gap: 1rem;
 }
 
-.about-card {
+.about-panel {
     background-color: white;
     border-radius: 8px;
     padding: 1.5rem;
     box-shadow: var(--shadow);
 }
 
-.about-card h2,h3 {
+.about-panel h2,
+.about-panel h3 {
     color: var(--primary-color);
     margin-bottom: 1rem;
 }
 
-.about-card p {
+.about-panel p {
     margin-bottom: 1rem;
 }
 
-.about-card ul {
+.about-panel ul {
     padding-left: 1.5rem;
 }
 
-.about-card li {
+.about-panel li {
     margin-bottom: .5rem;
 }
 
@@ -193,12 +194,12 @@ section {
     margin-bottom: 2rem;
 }
 
-.service-grid {
+.service-layout {
     display: grid;
     gap: 1rem;
 }
 
-.service-card {
+.service-panel {
     background-color: white;
     padding: 1.5rem;
     border-radius: 8px;
@@ -207,11 +208,11 @@ section {
     transition: 0.3s ease;
 }
 
-.service-card:hover {
+.service-panel:hover {
     transform: translateY(-5px);
 }
 
-.service-card h3 {
+.service-panel h3 {
     color: var(--primary-color);
     margin-bottom: .75rem;
 }
@@ -231,7 +232,7 @@ section {
     gap: 1rem;
 }
 
-.value-card {
+.value-panel {
     background-color: white;
     border-radius: 8px;
     padding: 1.5rem;
@@ -239,11 +240,11 @@ section {
     transition: 0.3s ease;
 }
 
-.value-card:hover {
+.value-panel:hover {
     transform: translateY(-5px);
 }
 
-.value-card h3 {
+.value-panel h3 {
     color: var(--primary-color);
     margin-bottom: .75rem;
 }
@@ -327,7 +328,7 @@ footer p {
         grid-template-columns: repeat(2, 1fr);
     }
 
-    .service-grid {
+    .service-layout {
         grid-template-columns: repeat(2, 1fr);
     }
 
