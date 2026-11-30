@@ -55,7 +55,7 @@ async function carregarPrincipios() {
         console.error("Erro ao carregar JSON:", error);
 
         valuesContainer.innerHTML = `
-            <article class="value-card">
+            <article class="value-panel">
                 <h3>Informação indisponível</h3>
                 <p>
                     Os princípios da Câmara de Comércio não puderam ser carregados neste momento.
@@ -81,7 +81,7 @@ function mostrarPrincipios(principles) {
     principles.forEach(principle => {
 
         const card = document.createElement("article");
-        card.classList.add("value-card");
+        card.classList.add("value-panel");
 
         const title = document.createElement("h3");
         title.textContent = principle.title || "Sem título";
