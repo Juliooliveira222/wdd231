@@ -161,7 +161,7 @@ section {
     box-shadow: var(--shadow);
 }
 
-.about-card h2 {
+.about-card h2,h3 {
     color: var(--primary-color);
     margin-bottom: 1rem;
 }
