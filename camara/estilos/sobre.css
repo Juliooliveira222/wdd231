@@ -1,5 +1,8 @@
-
 @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
+
+/* ==========================
+   VARIÁVEIS
+========================== */
 
 :root {
     --primary-color: #1f4e79;
@@ -8,7 +11,12 @@
     --text-color: #333;
     --white: #ffffff;
     --max-width: 1200px;
+    --shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
 }
+
+/* ==========================
+   RESET
+========================== */
 
 * {
     margin: 0;
@@ -16,56 +24,44 @@
     box-sizing: border-box;
 }
 
+img {
+    max-width: 100%;
+    display: block;
+}
+
 body {
     font-family: 'Roboto', sans-serif;
-    color: var(--text-color);
     background-color: var(--secondary-color);
+    color: var(--text-color);
     line-height: 1.6;
 }
 
+/* ==========================
+   HEADER
+========================== */
+
 header {
     background-color: var(--primary-color);
-    color: var(--white);
+    color: white;
 }
 
 .header-content {
     max-width: var(--max-width);
     margin: 0 auto;
+    text-align: center;
     padding: 1rem;
 }
 
-header h1 {
-    text-align: center;
+.header-content h1 {
+    font-size: 1.8rem;
 }
+
+/* ==========================
+   NAVEGAÇÃO
+========================== */
 
 nav {
     background-color: #173955;
-}
-
-.navigation {
-    list-style: none;
-    display: none;
-    flex-direction: column;
-}
-
-.navigation li {
-    text-align: center;
-}
-
-.navigation a {
-    display: block;
-    padding: 1rem;
-    color: var(--white);
-    text-decoration: none;
-    transition: background-color .3s;
-}
-
-.navigation a:hover {
-    background-color: var(--accent-color);
-}
-
-.navigation.open {
-    display: flex;
 }
 
 #menu {
@@ -73,9 +69,54 @@ nav {
     border: none;
     color: white;
     font-size: 2rem;
-    padding: .5rem 1rem;
     cursor: pointer;
+    padding: .75rem 1rem;
 }
+
+#menu::before {
+    content: "☰";
+}
+
+#menu.open::before {
+    content: "✕";
+}
+
+.navigation {
+    display: none;
+    flex-direction: column;
+    list-style: none;
+    width: 100%;
+}
+
+.navigation.open {
+    display: flex;
+}
+
+.navigation li {
+    width: 100%;
+}
+
+.navigation a {
+    display: block;
+    text-decoration: none;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    transition: 0.3s ease;
+}
+
+.navigation a:hover {
+    background-color: var(--accent-color);
+}
+
+.navigation a.active {
+    background-color: var(--accent-color);
+    font-weight: bold;
+}
+
+/* ==========================
+   MAIN
+========================== */
 
 main {
     max-width: var(--max-width);
@@ -87,29 +128,42 @@ section {
     margin-bottom: 2rem;
 }
 
+/* ==========================
+   HERO
+========================== */
+
 .page-header {
-    text-align: center;
-    background: var(--primary-color);
+    background-color: var(--primary-color);
     color: white;
-    padding: 3rem 1rem;
+    text-align: center;
+    padding: 2.5rem 1rem;
     border-radius: 8px;
 }
 
 .page-header h1 {
-    margin-bottom: .5rem;
+    font-size: 2rem;
+    margin-bottom: 1rem;
 }
+
+.page-header p {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* ==========================
+   SOBRE
+========================== */
 
 .about-content {
     display: grid;
     gap: 1rem;
-    margin-top: 2rem;
 }
 
 .about-card {
-    background: white;
-    padding: 1.5rem;
+    background-color: white;
     border-radius: 8px;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    padding: 1.5rem;
+    box-shadow: var(--shadow);
 }
 
 .about-card h2 {
@@ -117,17 +171,25 @@ section {
     margin-bottom: 1rem;
 }
 
-.about-card ul {
-    padding-left: 1.25rem;
+.about-card p {
+    margin-bottom: 1rem;
 }
 
-.services-section {
-    margin-top: 2rem;
+.about-card ul {
+    padding-left: 1.5rem;
 }
+
+.about-card li {
+    margin-bottom: .5rem;
+}
+
+/* ==========================
+   SERVIÇOS
+========================== */
 
 .services-section h2 {
-    text-align: center;
     color: var(--primary-color);
+    text-align: center;
     margin-bottom: 2rem;
 }
 
@@ -137,29 +199,65 @@ section {
 }
 
 .service-card {
-    background: white;
+    background-color: white;
     padding: 1.5rem;
     border-radius: 8px;
     text-align: center;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
-    transition: transform .3s ease;
+    box-shadow: var(--shadow);
+    transition: 0.3s ease;
 }
 
 .service-card:hover {
-    transform: translateY(-4px);
+    transform: translateY(-5px);
 }
 
 .service-card h3 {
     color: var(--primary-color);
-    margin-bottom: .5rem;
+    margin-bottom: .75rem;
 }
 
-.cta-section {
-    margin-top: 3rem;
+/* ==========================
+   PRINCÍPIOS (JSON)
+========================== */
+
+.community-values h2 {
     text-align: center;
+    color: var(--primary-color);
+    margin-bottom: 2rem;
+}
+
+#values-container {
+    display: grid;
+    gap: 1rem;
+}
+
+.value-card {
     background-color: white;
-    padding: 2rem;
     border-radius: 8px;
+    padding: 1.5rem;
+    box-shadow: var(--shadow);
+    transition: 0.3s ease;
+}
+
+.value-card:hover {
+    transform: translateY(-5px);
+}
+
+.value-card h3 {
+    color: var(--primary-color);
+    margin-bottom: .75rem;
+}
+
+/* ==========================
+   BOTÃO CTA
+========================== */
+
+.cta-section {
+    background-color: white;
+    border-radius: 8px;
+    text-align: center;
+    padding: 2rem;
+    box-shadow: var(--shadow);
 }
 
 .cta-section h2 {
@@ -173,29 +271,40 @@ section {
 
 .btn-primary {
     display: inline-block;
+    width: 100%;
+    max-width: 300px;
+    padding: 1rem;
     background-color: var(--primary-color);
     color: white;
-    padding: .8rem 1.5rem;
-    border-radius: 5px;
     text-decoration: none;
-    font-weight: 500;
-    transition: background-color .3s ease;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s ease;
 }
 
 .btn-primary:hover {
     background-color: var(--accent-color);
 }
 
+/* ==========================
+   FOOTER
+========================== */
+
 footer {
     background-color: var(--primary-color);
     color: white;
-    padding: 1.5rem;
     text-align: center;
+    margin-top: 3rem;
+    padding: 2rem 1rem;
 }
 
 footer p {
     margin: .3rem 0;
 }
+
+/* ==========================
+   TABLET
+========================== */
 
 @media screen and (min-width: 768px) {
 
@@ -207,6 +316,11 @@ footer p {
         display: flex;
         flex-direction: row;
         justify-content: center;
+        gap: 1rem;
+    }
+
+    .navigation li {
+        width: auto;
     }
 
     .about-content {
@@ -214,10 +328,41 @@ footer p {
     }
 
     .service-grid {
-        grid-template-columns: repeat(3, 1fr);
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #values-container {
+        grid-template-columns: repeat(2, 1fr);
     }
 
     .page-header h1 {
         font-size: 2.5rem;
+    }
+
+    .btn-primary {
+        width: auto;
+    }
+}
+
+/* ==========================
+   DESKTOP
+========================== */
+
+@media screen and (min-width: 1024px) {
+
+    .service-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    #values-container {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .about-content {
+        gap: 2rem;
+    }
+
+    .page-header h1 {
+        font-size: 3rem;
     }
 }
