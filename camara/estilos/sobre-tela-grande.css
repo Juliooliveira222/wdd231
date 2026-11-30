@@ -1,0 +1,22 @@
+/* ==========================
+   DESKTOP
+========================== */
+
+@media screen and (min-width: 1024px) {
+
+    .service-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    #values-container {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .about-content {
+        gap: 2rem;
+    }
+
+    .page-header h1 {
+        font-size: 3rem;
+    }
+}
