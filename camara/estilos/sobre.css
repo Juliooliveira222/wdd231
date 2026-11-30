@@ -1,0 +1,223 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
+
+:root {
+    --primary-color: #1f4e79;
+    --secondary-color: #f4f4f4;
+    --accent-color: #d48c18;
+    --text-color: #333;
+    --white: #ffffff;
+    --max-width: 1200px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    color: var(--text-color);
+    background-color: var(--secondary-color);
+    line-height: 1.6;
+}
+
+header {
+    background-color: var(--primary-color);
+    color: var(--white);
+}
+
+.header-content {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+header h1 {
+    text-align: center;
+}
+
+nav {
+    background-color: #173955;
+}
+
+.navigation {
+    list-style: none;
+    display: none;
+    flex-direction: column;
+}
+
+.navigation li {
+    text-align: center;
+}
+
+.navigation a {
+    display: block;
+    padding: 1rem;
+    color: var(--white);
+    text-decoration: none;
+    transition: background-color .3s;
+}
+
+.navigation a:hover {
+    background-color: var(--accent-color);
+}
+
+.navigation.open {
+    display: flex;
+}
+
+#menu {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 2rem;
+    padding: .5rem 1rem;
+    cursor: pointer;
+}
+
+main {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+section {
+    margin-bottom: 2rem;
+}
+
+.page-header {
+    text-align: center;
+    background: var(--primary-color);
+    color: white;
+    padding: 3rem 1rem;
+    border-radius: 8px;
+}
+
+.page-header h1 {
+    margin-bottom: .5rem;
+}
+
+.about-content {
+    display: grid;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.about-card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.about-card h2 {
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.about-card ul {
+    padding-left: 1.25rem;
+}
+
+.services-section {
+    margin-top: 2rem;
+}
+
+.services-section h2 {
+    text-align: center;
+    color: var(--primary-color);
+    margin-bottom: 2rem;
+}
+
+.service-grid {
+    display: grid;
+    gap: 1rem;
+}
+
+.service-card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    transition: transform .3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-4px);
+}
+
+.service-card h3 {
+    color: var(--primary-color);
+    margin-bottom: .5rem;
+}
+
+.cta-section {
+    margin-top: 3rem;
+    text-align: center;
+    background-color: white;
+    padding: 2rem;
+    border-radius: 8px;
+}
+
+.cta-section h2 {
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.cta-section p {
+    margin-bottom: 1.5rem;
+}
+
+.btn-primary {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: white;
+    padding: .8rem 1.5rem;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: background-color .3s ease;
+}
+
+.btn-primary:hover {
+    background-color: var(--accent-color);
+}
+
+footer {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 1.5rem;
+    text-align: center;
+}
+
+footer p {
+    margin: .3rem 0;
+}
+
+@media screen and (min-width: 768px) {
+
+    #menu {
+        display: none;
+    }
+
+    .navigation {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    .about-content {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .service-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .page-header h1 {
+        font-size: 2.5rem;
+    }
+}
