@@ -269,7 +269,7 @@ section {
     margin-bottom: 1.5rem;
 }
 
-.btn-primary {
+.join-button {
     display: inline-block;
     width: 100%;
     max-width: 300px;
@@ -282,7 +282,7 @@ section {
     transition: 0.3s ease;
 }
 
-.btn-primary:hover {
+.join-button:hover {
     background-color: var(--accent-color);
 }
 
