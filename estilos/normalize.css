@@ -1,46 +1,46 @@
+/* Reset/Normalize simplificado */
+
+html {
+    line-height: 1.15;
+    -webkit-text-size-adjust: 100%;
+}
+
 body {
-	font-family: Roboto, sans-serif;
+    margin: 0;
 }
 
-h1 {
-	text-align: center;
+main {
+    display: block;
 }
 
-h2 {
-	margin: 1rem 0;
-	text-shadow: 0 0 30px #111;
-}
-
+h1,
+h2,
+h3,
 p {
-	margin: 0;
-}
-
-.grid {
-	display: grid;
-	grid-gap: 0.5rem;
-	grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-}
-
-section {
-	margin: 0.5rem;
-	padding: 0.5rem;
-	background-color: #eee;
-	border: 1px solid rgb(0 0 0 / 10%);
-	display: flex;
-	flex-direction: column;
-	align-items: center;
-
-	& > p {
-		min-height: 60px;
-		font-size: smaller;
-		text-align: center;
-	}
+    margin: 0;
 }
 
 img {
-	width: auto;
-	max-width: 325px;
-	box-shadow: 0 0 30px #555;
-	height: 200px;
-	border: 1px solid #333;
+    border-style: none;
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
 }

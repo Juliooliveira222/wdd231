@@ -1,118 +1,202 @@
-*{
-    font-family: "josefin sans", sans-serif;
-    box-sizing: border-box;
- }
+:root {
+    --primary: #003366;
+    --secondary: #00509d;
+    --accent: #f4f4f4;
+    --dark: #222;
+    --light: #ffffff;
+    --completed: #2e7d32;
+}
 
- header {
-    display: grid;
-    grid-template-columns: 24px auto 44px;
-    padding: 5px 0 5px 10px;
-    border-bottom: solid 1px  #ddd;
-    column-gap: 8px;
-    align-items: end;
- }
+body {
+    font-family: "Roboto", sans-serif;
+    color: var(--dark);
+    background-color: var(--light);
+    line-height: 1.6;
+}
 
- header img {
-    display: block;
-    width: 100%;
+/* HEADER */
+
+header {
+    background-color: var(--primary);
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 1rem;
+}
+
+.site-logo {
+    width: 80px;
     height: auto;
-    padding-bottom: 4px;
- }
+}
 
- header span {
+header span {
+    flex-grow: 1;
+    margin-left: 1rem;
     font-size: 1.2rem;
-    color: #3D405B;
- }
+    font-weight: bold;
+}
 
-.hamburger {
-    background: transparent;
+#menu {
     border: none;
-    color: #3D405B;
+    background: none;
+    color: white;
+    font-size: 2rem;
     cursor: pointer;
-    width: 44px;
-    height: 44px;
-    padding: 0;
-    font-size: 1.8rem;
-    border-radius: 8px;
-    transition: background-color .2s ease, color .2s ease;
 }
 
-.hamburger:hover {
-    background-color: #f1f1f1;
-}
+/* NAV */
 
-.hamburger::after {
-    content: "☰";
-}
-
-.hamburger.show::after {
-    content: "✕";
-}
-
-.navegacao {
+nav {
     display: none;
+    flex-direction: column;
+    background-color: var(--secondary);
 }
 
-.navegacao.show {
-    display: block;
+nav.open {
+    display: flex;
 }
 
-.navegacao ul {
-    list-style-type: none;
-    padding: 0;
-    margin: 0; 
+nav a {
+    color: white;
+    padding: 1rem;
+    border-top: 1px solid rgba(255,255,255,.2);
 }
 
-.navegacao a {
-   display: block;
-   padding: .8rem 10px;
-   color: #3D405B;
-   text-decoration: none;
-   border-bottom: solid 1px #ddd;
+nav a:hover {
+    background-color: rgba(255,255,255,.15);
 }
 
-.navegacao li.atual {
-    background-color: #eee;
+nav a[aria-current="page"] {
+    background-color: black;
+}
+
+/* MAIN */
+
+main {
+    padding: 1rem;
+    max-width: 1200px;
+    margin: 0 auto;
 }
 
 h1 {
-   margin-left: 10px;
+    text-align: center;
+    margin: 1rem 0;
 }
 
-.navegacao a:hover {
-    background-color: #f1f1f1;
-}  
+section {
+    margin-bottom: 2rem;
+}
+
+section h2 {
+    background-color: var(--primary);
+    color: white;
+    padding: .8rem;
+    border-radius: 5px 5px 0 0;
+}
+
+.sobre-texto,
+.foto,
+.cursos {
+    background-color: var(--accent);
+    padding: 1rem;
+}
+
+/* FOTO */
+
+.foto img {
+    max-width: 250px;
+    margin: 1rem auto;
+    border-radius: 10px;
+}
+
+/* FILTROS */
+
+.filtros {
+    display: flex;
+    gap: .5rem;
+    justify-content: center;
+    flex-wrap: wrap;
+
+    margin: 1rem 0;
+}
+
+.filtros button {
+    border: none;
+    padding: .75rem 1.5rem;
+    border-radius: 5px;
+
+    background-color: var(--primary);
+    color: white;
+
+    cursor: pointer;
+}
+
+.filtros button:hover {
+    background-color: var(--secondary);
+}
+
+/* CURSOS */
+
+#cursos-lista {
+    display: grid;
+    gap: 1rem;
+}
+
+.course {
+    border: none;
+    border-radius: 5px;
+
+    padding: 1rem;
+
+    font-weight: bold;
+    background-color: #ddd;
+}
+
+.completed {
+    background-color: var(--completed);
+    color: white;
+}
+
+#total-creditos {
+    font-weight: bold;
+    text-align: center;
+    margin-top: 1rem;
+}
+
+/* DIALOG */
+
+dialog {
+    border: none;
+    border-radius: 10px;
+    padding: 2rem;
+    max-width: 500px;
+}
+
+dialog::backdrop {
+    background-color: rgba(0,0,0,.6);
+}
+
+/* FOOTER */
 
 footer {
-    background-color: #eee;
-    padding: 1rem 10px;
+    background-color: var(--primary);
+    color: white;
+
+    padding: 1.5rem;
     text-align: center;
 }
 
 .social {
     display: flex;
     justify-content: center;
-    gap: 10px;
-}
+    gap: 1rem;
 
-.social a {
-   display: flex;
-   border: #ddd solid 1px;
-   border-radius: 50%;
-   justify-content: center;
-   align-items: center;
-   width: 44px;
-   height: 44px;
+    margin-bottom: 1rem;
 }
 
 .social img {
-   width: 22px;
-   height: 22px;
+    width: 40px;
 }
-
-.social a:hover {
-    background-color: #ddd;
-}
-
-
-
