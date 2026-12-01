@@ -1,24 +1,20 @@
-const menuBtn =
-    document.querySelector("#menu-button");
+const currentYear = document.querySelector("#currentYear");
+const lastModified = document.querySelector("#lastModified");
 
-const menu =
-    document.querySelector("#navigation");
+if (currentYear) {
+    currentYear.textContent = new Date().getFullYear();
+}
 
-if (menuBtn && menu) {
+if (lastModified) {
 
-    menuBtn.addEventListener("click", () => {
+    const data = new Date(document.lastModified);
 
-        menu.classList.toggle("open");
+    const dataFormatada =
+        data.toLocaleDateString("pt-BR");
 
-        const aberto =
-            menu.classList.contains("open");
+    const horaFormatada =
+        data.toLocaleTimeString("pt-BR");
 
-        menuBtn.setAttribute(
-            "aria-expanded",
-            aberto
-        );
-
-        menuBtn.textContent =
-            aberto ? "✖" : "☰";
-    });
+    lastModified.textContent =
+        `Última atualização: ${dataFormatada} ${horaFormatada}`;
 }

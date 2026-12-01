@@ -1,0 +1,340 @@
+:root {
+    --azul-principal: #0b3d5c;
+    --azul-claro: #4da3d9;
+    --laranja: #e89a54;
+    --cinza-fundo: #ececec;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Roboto", sans-serif;
+    background: var(--cinza-fundo);
+    color: #222;
+    line-height: 1.6;
+}
+
+/* HEADER */
+
+header {
+    background-color: var(--azul-principal);
+    padding: 1rem;
+    position: relative;
+     box-shadow: 0 2px 8px rgba(0,0,0,.15);
+}
+
+.logo h1 {
+    color: white;
+    font-size: 1.4rem;
+}
+
+main section {
+    margin: 2rem auto;
+}
+
+/* MENU MOBILE */
+
+#menu-button {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+
+    width: 40px;
+    height: 40px;
+
+    background: transparent;
+    border: none;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    gap: 6px;
+
+    cursor: pointer;
+}
+
+#menu-button span {
+    width: 30px;
+    height: 3px;
+    background: white;
+    border-radius: 2px;
+    transition: all .3s ease;
+}
+
+#menu-button.open span:nth-child(1) {
+    transform: rotate(45deg) translate(6px, 6px);
+}
+
+#menu-button.open span:nth-child(2) {
+    opacity: 0;
+}
+
+#menu-button.open span:nth-child(3) {
+    transform: rotate(-45deg) translate(7px, -7px);
+}
+
+#navigation {
+    display: none;
+    margin-top: 1rem;
+}
+
+#navigation.open {
+    display: block;
+}
+
+#navigation ul {
+    list-style: none;
+}
+
+#navigation a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 1rem;
+}
+
+#navigation a:hover {
+    background: rgba(255,255,255,.1);
+}
+
+#navigation a[aria-current="page"] {
+    color: gold;
+    font-weight: bold;
+}
+
+#navigation a[aria-current="page"]::after {
+    width: 100%;
+}
+
+
+/* HERO */
+
+.destaque-principal {
+    background-image:
+        linear-gradient(
+            rgba(0,0,0,.45),
+            rgba(0,0,0,.45)
+        ),
+        url("../imagens/hero-camara.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    color: white;
+    text-align: center;
+
+    padding: 5rem 1rem;
+}
+
+.conteudo-destaque {
+    max-width: 800px;
+    margin: auto;
+}
+
+.destaque-principal h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.destaque-principal p {
+    margin-bottom: 1.5rem;
+}
+
+/* BOTÕES */
+
+.botoes-destaque {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.botao {
+    text-decoration: none;
+    padding: 1rem 1.5rem;
+    border-radius: 6px;
+    display: inline-block;
+    transition: .3s;
+}
+
+.botao:hover {
+    transform: translateY(-3px);
+}
+
+.botao-associar {
+    background-color: #e89a54;
+    color: #000;
+    font-weight: 700;
+
+    box-shadow:
+        0 4px 12px rgba(0,0,0,.25);
+}
+
+
+.botao-diretorio {
+    background: var(--azul-principal);
+    color: white;
+}
+
+.botao,
+.cartao-associado,
+.weather-day {
+    transition: all .3s ease;
+}
+
+/* SEÇÕES */
+
+main section {
+    margin: 1.5rem 1rem;
+}
+
+.busca-empresas,
+.sobre-camara,
+.cartao-informativo,
+.convite-associacao,
+.cartao-associado {
+    background: white;
+    border-radius: 10px;
+    padding: 1.5rem;
+
+    box-shadow:
+        0 2px 10px rgba(0,0,0,.08);
+}
+
+/* BUSCA */
+
+.busca-empresas form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.busca-empresas input,
+.busca-empresas button {
+    padding: 1rem;
+}
+
+/* EVENTOS */
+
+.grade-informacoes {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+/* CLIMA */
+
+#weather-forecast {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.weather-day {
+    width: 120px;
+    text-align: center;
+    padding: 1rem;
+    border-radius: 8px;
+    background: #f4f4f4;
+    min-width: 130px;
+}
+
+/* EMPRESAS */
+
+.grade-associados {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.cartao-associado:hover {
+    transform: translateY(-5px);
+}
+
+.cartao-associado {
+    text-align: center;
+}
+
+.cartao-associado h3 {
+    margin-top: 1rem;
+}
+
+.cartao-associado p {
+    color: #666;
+}
+
+
+.logo-associado {
+    width: 120px;
+    height: auto;
+}
+
+/* CTA */
+
+.convite-associacao {
+    text-align: center;
+}
+
+/* FOOTER */
+footer {
+    background-color: var(--azul-principal);
+    border-top: 5px solid var(--azul-claro);
+
+    color: white;
+
+    padding: 2rem 1rem;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 1.5rem;
+
+    text-align: center;
+}
+
+footer h3 {
+    margin-bottom: .75rem;
+}
+
+footer address {
+    font-style: normal;
+    line-height: 1.8;
+}
+
+.footer-meta p {
+    margin-bottom: .5rem;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.social-links a {
+    display: inline-block;
+
+    transition:
+        transform .3s ease,
+        opacity .3s ease;
+}
+
+.social-links a:hover {
+    transform: translateY(-4px);
+    opacity: .85;
+}
+
+.social-links img {
+    width: 48px;
+    height: 48px;
+}
+
+#lastModified {
+    opacity: .8;
+    font-size: .9rem;
+}
