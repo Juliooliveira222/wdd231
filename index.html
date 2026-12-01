@@ -2,98 +2,185 @@
 <html lang="pt-BR">
 
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta property="og:title" content="WDD 231 - Página Inicial">
-  <meta property="og:description"
-    content="Página inicial do curso WDD 231 com informações, projetos futuros e habilidades adquiridas em classes anteriores.">
-  <meta property="og:image" content="https://juliooliveira222.github.io/wdd231/camara/imagens/perfil.jpg">
-  <meta property="og:url" content="https://juliooliveira222.github.io/wdd231/camara/index.html">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>WDD 231 - Página Inicial</title>
-  <meta name="description"
-    content="Página inicial WDD 231 com informações sobre o curso e projetos futuros, mostrando habilidades adquiridas em classes anteriores">
-  <meta name="author" content="Júlio Oliveira">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="icon" href="favicon.ico">
-  <link rel="stylesheet" href="estilos/normalize.css">
-  <link rel="stylesheet" href="estilos/telas-pequenas.css">
-  <link rel="stylesheet" href="estilos/telas-grandes.css">
+    <title>WDD 231 - Página Inicial</title>
+    <meta name="description"
+        content="Página inicial de Júlio Oliveira para o curso WDD 231, apresentando projetos, habilidades e informações pessoais.">
+    <meta name="author" content="Júlio Oliveira Batista de Jesus">
 
-  <script src="scripts/navegacao.js" defer></script>
-  <script src="scripts/data.js" defer></script>
-  <script src="scripts/curso.js" defer></script>
+    <meta property="og:title" content="WDD 231 - Página Inicial">
+    <meta property="og:description"
+        content="Página inicial do curso WDD 231 com informações pessoais, projetos e cursos concluídos.">
+    <meta property="og:image"
+        content="https://juliooliveira222.github.io/wdd231/imagens/perfil.svg">
+    <meta property="og:url"
+        content="https://juliooliveira222.github.io/wdd231/index.html">
+    <meta property="og:type" content="website">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Favicon -->
+    <link rel="icon" href="favicon.ico">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="camara/estilos/normalize.css">
+    <link rel="stylesheet" href="camara/estilos/tela-pequena.css">
+    <link rel="stylesheet" href="camara/estilos/tela-grande.css">
+
+    <!-- Scripts -->
+    <script src="camara/scripts/navegacao.js" defer></script>
+    <script src="camara/scripts/data.js" defer></script>
+    <script src="camara/scripts/curso.js" defer></script>
 </head>
 
 <body>
-  <header>
-    <img class="site-logo" src="imagens/logo.svg" alt="Logo BS </>">
-    <span>Júlio Oliveira | WDD 231</span>
-    <button id="menu" aria-label="Abrir menu">☰</button>
-  </header>
 
-  <nav>
-    <a href="index.html">Página Inicial</a>
-    <a href="camara/index.html">Projeto da Câmara</a>
-    <a href="final/index.html">Projeto Final</a>
-  </nav>
+    <header>
+        <img class="site-logo"
+            src="camara/imagens/logo.svg"
+            alt="Logo do site">
 
-  <main>
-    <h1>WDD 231</h1>
+        <span>Júlio Oliveira | WDD 231</span>
 
-    <section class="sobre">
-      <h2>Sobre Mim</h2>
-      <div class="sobre-texto">
-        <p>Olá! Meu nome é Júlio Oliveira Batista de Jesus, sou natural de Estância,Sergipe, e atualmente moro em Caçapava-SP.
-          <br><br>
-          Sou casado com Joana Dart a mais de 11 anos, amo minha esposa ela é muito especial para mim.
-          <br><br>
-          Sou Mecânico de Aeronaves na Empresa Embraer e atualmente estou cursando Desenvolvimento de Software pela BYU-Idaho.
-         
-          <br><br>
-          Sou membro de A Igreja de Jesus Cristo dos Santos dos Últimos Dias, me batizei dia 22 de Agosto de 2015 
-		  dia muito especial para mim que inclusive foi meu casamento.
+        <button
+            id="menu"
+            aria-label="Abrir menu de navegação"
+            aria-expanded="false">
+            ☰
+        </button>
+    </header>
+
+    <nav>
+        <a href="index.html" aria-current="page">
+            Página Inicial
+        </a>
+
+        <a href="camara/index.html">
+            Projeto da Câmara
+        </a>
+
+        <a href="final/index.html">
+            Projeto Final
+        </a>
+    </nav>
+
+    <main>
+        <h1>WDD 231</h1>
+
+        <section class="sobre">
+            <h2>Sobre Mim</h2>
+
+            <div class="sobre-texto">
+
+                <p>
+                    Olá! Meu nome é Júlio Oliveira Batista de Jesus.
+                    Sou natural de Estância, Sergipe, e atualmente moro
+                    em Caçapava, São Paulo.
+                </p>
+
+                <p>
+                    Sou casado com Joana Dart há mais de 11 anos.
+                    Minha esposa é uma pessoa muito especial para mim.
+                </p>
+
+                <p>
+                    Trabalho como Mecânico de Aeronaves na Embraer e
+                    atualmente estou cursando Desenvolvimento de Software
+                    pela BYU–Idaho.
+                </p>
+
+                <p>
+                    Sou membro de A Igreja de Jesus Cristo dos Santos dos Últimos Dias.
+                    Fui batizado em 22 de agosto de 2015, uma data muito especial
+                    para mim, pois também foi o dia do meu casamento.
+                </p>
+
+            </div>
+        </section>
+
+        <section class="foto">
+            <h2>Foto do Estudante</h2>
+
+            <img
+                src="camara/imagens/perfil.svg"
+                alt="Júlio Oliveira Batista de Jesus"
+                loading="lazy"
+                width="400"
+                height="400">
+        </section>
+
+        <section class="cursos">
+            <h2>Cursos de Certificado Web e Computação</h2>
+
+            <div class="filtros">
+                <button id="todos">Todos</button>
+                <button id="cse">CSE</button>
+                <button id="wdd">WDD</button>
+            </div>
+
+            <div id="cursos-lista">
+                <!-- Gerado pelo JavaScript -->
+            </div>
+
+            <p id="total-creditos"></p>
+        </section>
+    </main>
+
+    <dialog id="infos-do-curso" aria-modal="true">
+    </dialog>
+
+    <footer>
+
+        <div class="social">
+
+            <a href="https://github.com/Juliooliveira222"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GitHub">
+
+                <img
+                    src="imagens/github.svg"
+                    alt="GitHub">
+            </a>
+
+            <a href="https://linkedin.com/júlio-oliveira-358567167"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn">
+
+                <img
+                    src="imagens/linkedin.svg"
+                    alt="LinkedIn">
+            </a>
+
+            <a href="https://facebook.com/julio"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Facebook">
+
+                <img
+                    src="imagens/facebook.svg"
+                    alt="Facebook">
+            </a>
+
+        </div>
+
+        <p>
+            © <span id="anoAtual"></span>
+            Júlio Oliveira Batista de Jesus
+            | Caçapava-SP, Brasil
         </p>
-      </div>
-    </section>
 
-    <section class="foto">
-      <h2>Foto do Estudante</h2>
-      <img src="imagens/perfil.svg" alt="Foto do Júlio Oliveira" loading="lazy" width="1254"
-        height="1254">
-    </section>
+        <p id="ultimaModificacao"></p>
 
-    <section class="cursos">
-      <h2>Cursos de Certificado Web e Computação</h2>
+    </footer>
 
-      <div class="filtros">
-        <button id="todos">Todos</button>
-        <button id="cse">CSE</button>
-        <button id="wdd">WDD</button>
-      </div>
-
-      <div id="cursos-lista">
-        <!-- O JS vai preencher aqui automaticamente -->
-      </div>
-
-      <p id="total-creditos"></p>
-    </section>
-  </main>
-  <dialog id="infos-do-curso"></dialog>
-
-  <footer>
-    <div class="social">
-      <a href="https://github.com/Juliooliveira222" target="_blank"><img src="imagens/github.svg" alt="GitHub"></a>
-      <a href="https://linkedin.com/in/júlio-oliveira-358567167" target="_blank"><img src="imagens/linkedin.svg"
-          alt="LinkedIn"></a>
-      <a href="https://facebook.com" target="_blank"><img src="imagens/facebook.svg"
-          alt="Facebook"></a>
-    </div>
-    <p>&copy; <span id="anoAtual"></span> Júlio Oliveira Batista de Jesus - Caçapava-SP, Brasil</p>
-    <p id="ultimaModificacao"></p>
-  </footer>
 </body>
 
 </html>

@@ -1,337 +1,202 @@
 :root {
-    --azul: #0b3c5d;
-    --verde: #2e8b57;
-    --dourado: #f4b400;
-    --cinza: #f4f4f4;
-    --texto: #333;
-    --branco: #fff;
-}
-
-/* RESET */
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-img {
-    max-width: 100%;
-    display: block;
+    --primary: #003366;
+    --secondary: #00509d;
+    --accent: #f4f4f4;
+    --dark: #222;
+    --light: #ffffff;
+    --completed: #2e7d32;
 }
 
 body {
-    font-family: Roboto, sans-serif;
-    background-color: var(--cinza);
-    color: var(--texto);
+    font-family: "Roboto", sans-serif;
+    color: var(--dark);
+    background-color: var(--light);
     line-height: 1.6;
-    overflow-x: hidden;
 }
 
 /* HEADER */
 
 header {
-    background-color: var(--azul);
+    background-color: var(--primary);
     color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
     padding: 1rem;
 }
 
-.logo {
-    text-align: center;
-    margin-bottom: .5rem;
+.site-logo {
+    width: 80px;
+    height: auto;
 }
 
-.logo h1 {
-    font-size: 1.4rem;
+header span {
+    flex-grow: 1;
+    margin-left: 1rem;
+    font-size: 1.2rem;
+    font-weight: bold;
 }
 
-#menu-button {
-    background: none;
+#menu {
     border: none;
+    background: none;
     color: white;
     font-size: 2rem;
     cursor: pointer;
-    display: block;
-    margin: 0 auto;
 }
 
-/* NAVEGAÇÃO */
+/* NAV */
 
-#navigation {
+nav {
     display: none;
+    flex-direction: column;
+    background-color: var(--secondary);
 }
 
-#navigation.open {
-    display: block;
+nav.open {
+    display: flex;
 }
 
-#navigation ul {
-    list-style: none;
-}
-
-#navigation a {
-    display: block;
+nav a {
     color: white;
-    text-decoration: none;
-    padding: .75rem 1rem;
-    border-radius: 8px;
-    transition: background-color .3s ease;
+    padding: 1rem;
+    border-top: 1px solid rgba(255,255,255,.2);
 }
 
-#navigation a:hover {
-    background-color: var(--dourado);
-    color: black;
+nav a:hover {
+    background-color: rgba(255,255,255,.15);
 }
 
-#navigation a[aria-current="page"] {
-    font-weight: bold;
-    color: #ffd700;
+nav a[aria-current="page"] {
+    background-color: black;
 }
 
 /* MAIN */
 
-main section {
-    margin-bottom: 2rem;
-}
-
-/* HERO */
-
-.destaque-principal {
-    background-image:
-        linear-gradient(
-            rgba(14,25,61,.45),
-            rgba(14,25,61,.45)
-        ),
-        url("../imagens/hero-camara.jpg");
-
-    background-size: cover;
-    background-position: center;
-
-    color: white;
-
-    text-align: center;
-
-    min-height: 450px;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
+main {
     padding: 1rem;
-}
-
-.conteudo-destaque {
-    max-width: 800px;
-}
-
-.destaque-principal h2 {
-    color: white;
-    margin-bottom: 1rem;
-}
-
-/* BOTÕES */
-
-.botao {
-    display: block;
-    text-align: center;
-    width: 100%;
-
-    padding: .9rem;
-
-    border-radius: 8px;
-
-    text-decoration: none;
-
-    margin-bottom: .75rem;
-}
-
-.botao-associar {
-    background-color: #f4a261;
-    color: black;
-}
-
-.botao-diretorio {
-    background-color: var(--azul);
-    color: white;
-}
-
-/* BUSCA */
-
-.busca-empresas {
-    background: white;
-    padding: 1.5rem;
-    border-radius: 8px;
-    margin: 1rem;
-}
-
-.busca-empresas form {
-    display: flex;
-    flex-direction: column;
-    gap: .75rem;
-}
-
-.busca-empresas input,
-.busca-empresas button {
-    width: 100%;
-    padding: .8rem;
-}
-
-.busca-empresas button {
-    background-color: var(--azul);
-    color: white;
-    border: none;
-    border-radius: 5px;
-    cursor: pointer;
-}
-
-/* SOBRE */
-
-.sobre-camara {
-    padding: 1rem;
-}
-
-.conteudo-sobre {
-    background: white;
-    padding: 1.5rem;
-    border-radius: 8px;
-}
-
-/* INFORMAÇÕES */
-
-.grade-informacoes {
-    display: grid;
-    gap: 1rem;
-    padding: 1rem;
-}
-
-.cartao-informativo {
-    background: white;
-    padding: 1.5rem;
-    border-radius: 8px;
-    box-shadow: 0 2px 8px rgba(0,0,0,.08);
-}
-
-/* CLIMA */
-
-#weather-forecast {
-    display: grid;
-    gap: 1rem;
-}
-
-.weather-day {
-    text-align: center;
-    padding: 1rem;
-
-    border-radius: 8px;
-
-    background: #f5f5f5;
-
-    box-shadow: 0 2px 6px rgba(0,0,0,.1);
-}
-
-.weather-day img {
-    width: 60px;
-    height: 60px;
+    max-width: 1200px;
     margin: 0 auto;
 }
 
-/* ASSOCIADOS */
+h1 {
+    text-align: center;
+    margin: 1rem 0;
+}
 
-.empresas-destaque {
+section {
+    margin-bottom: 2rem;
+}
+
+section h2 {
+    background-color: var(--primary);
+    color: white;
+    padding: .8rem;
+    border-radius: 5px 5px 0 0;
+}
+
+.sobre-texto,
+.foto,
+.cursos {
+    background-color: var(--accent);
     padding: 1rem;
 }
 
-.grade-associados {
+/* FOTO */
+
+.foto img {
+    max-width: 250px;
+    margin: 1rem auto;
+    border-radius: 10px;
+}
+
+/* FILTROS */
+
+.filtros {
+    display: flex;
+    gap: .5rem;
+    justify-content: center;
+    flex-wrap: wrap;
+
+    margin: 1rem 0;
+}
+
+.filtros button {
+    border: none;
+    padding: .75rem 1.5rem;
+    border-radius: 5px;
+
+    background-color: var(--primary);
+    color: white;
+
+    cursor: pointer;
+}
+
+.filtros button:hover {
+    background-color: var(--secondary);
+}
+
+/* CURSOS */
+
+#cursos-lista {
     display: grid;
     gap: 1rem;
 }
 
-.cartao-associado {
-    background: white;
-    padding: 1.5rem;
-    border-radius: 8px;
+.course {
+    border: none;
+    border-radius: 5px;
+
+    padding: 1rem;
+
+    font-weight: bold;
+    background-color: #ddd;
+}
+
+.completed {
+    background-color: var(--completed);
+    color: white;
+}
+
+#total-creditos {
+    font-weight: bold;
     text-align: center;
-
-    box-shadow: 0 2px 8px rgba(0,0,0,.08);
+    margin-top: 1rem;
 }
 
-.logo-associado {
-    width: 100px;
-    height: 100px;
+/* DIALOG */
 
-    object-fit: contain;
-
-    margin: 0 auto 1rem;
+dialog {
+    border: none;
+    border-radius: 10px;
+    padding: 2rem;
+    max-width: 500px;
 }
 
-/* ASSOCIAÇÃO */
-
-.convite-associacao {
-    background: white;
-    padding: 2rem 1rem;
-    text-align: center;
-}
-
-.convite-associacao p {
-    margin: 1rem 0;
+dialog::backdrop {
+    background-color: rgba(0,0,0,.6);
 }
 
 /* FOOTER */
 
 footer {
-    background-color: var(--azul);
+    background-color: var(--primary);
     color: white;
 
-    border-top: 5px solid #5fa8d3;
-
-    display: flex;
-    flex-direction: column;
-
+    padding: 1.5rem;
     text-align: center;
-
-    gap: 1rem;
-
-    padding: 2rem 1rem;
 }
 
-footer h2 {
-    color: white;
-}
-
-.social-links {
+.social {
     display: flex;
     justify-content: center;
-    flex-wrap: wrap;
     gap: 1rem;
+
+    margin-bottom: 1rem;
 }
 
-.social-links a {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-
-    width: 50px;
-    height: 50px;
-
-    border-radius: 50%;
-
-    transition: .3s ease;
-}
-
-.social-links a:hover {
-    background-color: var(--dourado);
-}
-
-.social-links img {
-    width: 32px;
-    height: 32px;
-}
-
-/* ACESSIBILIDADE */
-
-a:focus,
-button:focus,
-input:focus {
-    outline: 2px solid gold;
-    outline-offset: 2px;
+.social img {
+    width: 40px;
 }
