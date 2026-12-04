@@ -4,6 +4,7 @@ const container = document.querySelector("#locais-container");
 
 locais.forEach((local) => {
     const card = document.createElement("article");
+    console.log(local.descricao);
 
     card.classList.add("card");
 

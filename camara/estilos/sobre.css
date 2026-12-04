@@ -158,6 +158,12 @@ nav {
     font-size: 1.2rem;
 }
 
+.card p {
+    color: #444;
+    min-height: 80px;
+    line-height: 1.5;
+}
+
 .card figure {
     margin: 0;
 }
@@ -180,7 +186,7 @@ nav {
     background-color: #004080;
     color: white;
     padding: 0.8rem;
-
+    margin-top: auto;
     border-radius: 5px;
     cursor: pointer;
 
