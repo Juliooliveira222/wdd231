@@ -191,6 +191,10 @@ nav {
     background-color: #0066cc;
 }
 
+/* ==========================
+   TABLET
+========================== */
+
 @media screen and (min-width: 641px) {
 
     #locais-container {
