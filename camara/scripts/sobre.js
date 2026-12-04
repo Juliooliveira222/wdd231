@@ -1,107 +1,102 @@
-/* ==========================
-   MENU RESPONSIVO
-========================== */
+import { locais } from "../data/locais.mjs";
 
-const menuButton = document.querySelector("#menu");
-const navigation = document.querySelector(".navigation");
+const container = document.querySelector("#locais-container");
 
-if (menuButton && navigation) {
-    menuButton.addEventListener("click", () => {
-        navigation.classList.toggle("open");
-        menuButton.classList.toggle("open");
-    });
-}
+locais.forEach((local) => {
+    const card = document.createElement("article");
 
-/* ==========================
-   FOOTER
-========================== */
+    card.classList.add("card");
 
-const currentYear = document.querySelector("#currentyear");
-const lastModified = document.querySelector("#lastModified");
+    card.innerHTML = `
+    <h2>${local.nome}</h2>
 
-if (currentYear) {
-    currentYear.textContent = new Date().getFullYear();
-}
+    <figure>
+        <img
+            src="${local.imagem}"
+            alt="${local.nome}"
+            loading="lazy">
+    </figure>
 
-if (lastModified) {
-    lastModified.textContent =
-        `Última atualização: ${document.lastModified}`;
-}
+    <address>
+        ${local.endereco}
+    </address>
 
-/* ==========================
-   PRINCÍPIOS (JSON)
-========================== */
+    <p>
+        ${local.descricao}
+    </p>
 
-const valuesContainer = document.querySelector("#values-container");
+    <button>
+        Saiba Mais
+    </button>
+`;
 
-async function carregarPrincipios() {
 
-    if (!valuesContainer) return;
-
-    try {
-
-        const response = await fetch("dados/sobre.json");
-
-        if (!response.ok) {
-            throw new Error(`Erro HTTP: ${response.status}`);
-        }
-
-        const principles = await response.json();
-
-        mostrarPrincipios(principles);
-
-    } catch (error) {
-
-        console.error("Erro ao carregar JSON:", error);
-
-        valuesContainer.innerHTML = `
-            <article class="value-panel">
-                <h3>Informação indisponível</h3>
-                <p>
-                    Os princípios da Câmara de Comércio não puderam ser carregados neste momento.
-                </p>
-            </article>
-        `;
-    }
-}
-
-/* ==========================
-   EXIBIR PRINCÍPIOS
-========================== */
-
-function mostrarPrincipios(principles) {
-
-    if (!Array.isArray(principles)) {
-        console.error("O JSON não contém um array válido.");
-        return;
-    }
-
-    valuesContainer.innerHTML = "";
-
-    principles.forEach(principle => {
-
-        const card = document.createElement("article");
-        card.classList.add("value-panel");
-
-        const title = document.createElement("h3");
-        title.textContent = principle.title || "Sem título";
-
-        const description = document.createElement("p");
-        description.textContent =
-            principle.description || "Descrição não disponível.";
-
-        card.appendChild(title);
-        card.appendChild(description);
-
-        valuesContainer.appendChild(card);
-
-    });
-}
-
-/* ==========================
-   INICIALIZAÇÃO
-========================== */
-
-document.addEventListener("DOMContentLoaded", () => {
-    carregarPrincipios();
+    container.appendChild(card);
 });
+
+const visitMessage = document.querySelector("#visit-message");
+
+const lastVisit = localStorage.getItem("ultima-visita");
+
+const currentDate = Date.now();
+
+if (!lastVisit) {
+    visitMessage.textContent =
+    "Bem-vindo! Entre em contato conosco caso tenha alguma dúvida.";
+}
+else {
+    const difference =
+        currentDate - Number(lastVisit);
+
+    const days =
+        Math.floor(difference / 86400000);
+
+    const diferencaMs =
+    currentDate - Number(lastVisit);
+
+if (diferencaMs < 86400000)
+    {
+    visitMessage.textContent =
+        "Já voltou? Que legal!";
+    }
+    
+    else if (days === 1) {
+        visitMessage.textContent =
+            "Sua última visita foi há 1 dia.";
+    }
+    else {
+        visitMessage.textContent =
+            `Sua última visita foi há ${days} dias.`;
+    }
+}
+
+localStorage.setItem(
+    "ultima-visita",
+    currentDate
+);
+
+const currentYear =
+    document.querySelector("#currentyear");
+
+currentYear.textContent =
+    new Date().getFullYear();
+
+
+const lastModified =
+    document.querySelector("#lastModified");
+
+lastModified.textContent =
+    `Última atualização: ${document.lastModified}`;
+
+
+const menuButton =
+    document.querySelector("#menu");
+
+const navigation =
+    document.querySelector(".navigation");
+
+menuButton.addEventListener("click", () => {
+    navigation.classList.toggle("open");
+    menuButton.classList.toggle("open");
+});
+

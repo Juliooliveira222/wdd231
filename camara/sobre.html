@@ -4,24 +4,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Conheça a missão, visão e valores da Câmara de Comércio de Caçapava.">
-    <meta name="author" content="Júlio Oliveira">
-    <meta property="og:title" content="Câmara de Comércio Caçapava - Conectando Empresas">
-    <meta property="og:description" content="Descubra oportunidades de crescimento, networking e diretório de empresas locais em Caçapava.">
-    <meta property="og:image" content="https://juliooliveira222.github.io/wdd231/camara/imagens/hero-preview.jpg">
-    <meta property="og:url" content="https://juliooliveira222.github.io/wdd231/camara/index.html">
 
-    <title>Sobre | Câmara de Comércio de Caçapava</title>
+    <title>Descubra Caçapava | Câmara de Comércio</title>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="estilos/sobre-tela-grande.css">
+    <meta name="description" content="Conheça locais de interesse da cidade de Caçapava.">
+
+    <link rel="stylesheet" href="estilos/base.css">
     <link rel="stylesheet" href="estilos/sobre.css">
-    <link rel="icon" href="imagens/favicon.ico" type="image/x-icon">
 
-    <script src="scripts/sobre.js" defer></script>
-
+    <script src="scripts/sobre.js" type="module" defer></script>
+    <script src="data/locais.mjs" type="module" defer></script>
 </head>
 
 <body>
@@ -34,7 +26,7 @@
 
         <nav>
 
-            <button id="menu" aria-label="Abrir menu de navegação"></button>
+            <button id="menu" aria-label="Abrir menu"></button>
 
             <ul class="navigation">
                 <li><a href="index.html">Início</a></li>
@@ -49,152 +41,31 @@
 
     <main>
 
-        <!-- HERO -->
+        <section class="hero">
 
-       <section class="page-header">
-            <h2>Sobre a Câmara de Comércio de Caçapava</h2>
+            <h2>Descubra Caçapava</h2>
 
             <p>
-                Conheça nossa história, missão e compromisso com o
-                desenvolvimento econômico da cidade.
+                Conheça alguns dos locais mais importantes e interessantes
+                da nossa comunidade.
             </p>
 
-        </section>
-
-        <!-- SOBRE -->
-
-        <section class="about-content">
-
-            <article class="about-panel">
-
-                <h2>Nossa História</h2>
-
-                <p>
-                    A Câmara de Comércio de Caçapava foi criada com o objetivo
-                    de fortalecer os negócios locais e promover o crescimento
-                    econômico da região.
-                </p>
-
-                <p>
-                    Atuamos como uma ponte entre empresários,
-                    empreendedores e a comunidade, incentivando a colaboração
-                    e o desenvolvimento sustentável.
-                </p>
-
-            </article>
-
-            <article class="about-panel">
-
-                <h3>Nossa Missão</h3>
-
-                <p>
-                    Conectar empresas, apoiar empresários e criar
-                    oportunidades que contribuam para o fortalecimento da
-                    economia local.
-                </p>
-
-            </article>
-
-            <article class="about-panel">
-
-                <h3>Nossa Visão</h3>
-
-                <p>
-                    Ser referência regional no apoio ao empreendedorismo e na
-                    promoção de iniciativas que impulsionem o desenvolvimento
-                    econômico de Caçapava.
-                </p>
-
-            </article>
-
-            <article class="about-panel">
-
-                <h3>Nossos Valores</h3>
-
-                <ul>
-                    <li>Ética e transparência</li>
-                    <li>Valorização dos negócios locais</li>
-                    <li>Inovação e crescimento</li>
-                    <li>Cooperação entre empresas</li>
-                    <li>Compromisso com a comunidade</li>
-                </ul>
-
-            </article>
+            <div id="visit-message"></div>
 
         </section>
 
-        <!-- SERVIÇOS -->
+        <section class="discover-section">
 
-        <section class="services-section">
+            <h2>Locais de Interesse</h2>
 
-            <h2>Como Apoiamos as Empresas</h2>
+            <div id="locais-container">
 
-            <div class="service-layout">
-
-                <article class="service-panel">
-                    <h3>Networking</h3>
-
-                    <p>
-                        Eventos e encontros que aproximam empresários e criam
-                        novas oportunidades de negócios.
-                    </p>
-                </article>
-
-                <article class="service-panel">
-                    <h3>Capacitação</h3>
-
-                    <p>
-                        Workshops e treinamentos voltados para o crescimento
-                        profissional e empresarial.
-                    </p>
-                </article>
-
-                <article class="service-panel">
-                    <h3>Divulgação</h3>
-
-                    <p>
-                        Maior visibilidade para empresas associadas através do
-                        diretório empresarial.
-                    </p>
-                </article>
-
-                <article class="service-panel">
-                    <h3>Representação</h3>
-
-                    <p>
-                        Apoio institucional e representação dos interesses da
-                        comunidade empresarial local.
-                    </p>
-                </article>
+                <!--
+                    Os cartões serão criados pelo JavaScript
+                    utilizando os dados do arquivo locais.mjs
+                -->
 
             </div>
-
-        </section>
-
-        <!-- PRINCÍPIOS DINÂMICOS -->
-
-        <section class="community-values">
-
-            <h2>Nossos Princípios</h2>
-
-            <div id="values-container"></div>
-
-        </section>
-
-        <!-- CTA -->
-
-        <section class="cta-section">
-
-            <h2>Junte-se à Nossa Comunidade</h2>
-
-            <p>
-                Faça parte da Câmara de Comércio de Caçapava e aproveite os
-                benefícios de uma rede empresarial forte e colaborativa.
-            </p>
-
-            <a href="associacao.html" class="join-button">
-                Associe-se Agora
-            </a>
 
         </section>
 
@@ -208,13 +79,12 @@
         </p>
 
         <p id="lastModified"></p>
-        
-        <p> Júlio Oliveira | WDD 231 Projeto </p>
 
+        <p>
+            Júlio Oliveira | WDD 231
+        </p>
 
     </footer>
-
-    
 
 </body>
 
