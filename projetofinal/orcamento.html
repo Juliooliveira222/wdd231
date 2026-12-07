@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Orçamento | JJ Impressão 3D</title>
+
+    <meta name="description"
+        content="Solicite um orçamento personalizado para seu projeto de impressão 3D.">
+
+    <link rel="icon" href="favicon.ico">
+
+    <link rel="stylesheet" href="estilos/home.css">
+    <link rel="stylesheet" href="estilos/formulario.css">
+
+    <script src="scripts/catalogo.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+
+        <div class="logo-container">
+            <h1>JJ Impressão 3D</h1>
+        </div>
+
+        <nav>
+
+            <button id="menu" aria-label="Abrir menu"></button>
+
+            <ul class="navigation">
+
+                <li>
+                    <a href="index.html">
+                        Início
+                    </a>
+                </li>
+
+                <li>
+                    <a href="catalogo.html">
+                        Catálogo
+                    </a>
+                </li>
+
+                <li>
+                    <a href="orcamento.html" class="active">
+                        Orçamento
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <main>
+
+        <section class="hero-formulario">
+
+            <h2>
+                Solicitar Orçamento
+            </h2>
+
+            <p>
+                Conte-nos sobre seu projeto e entraremos em contato
+                com uma proposta personalizada.
+            </p>
+
+        </section>
+
+        <section class="formulario-container">
+
+            <form method="get" action="obrigado.html">
+
+                <label for="nome">
+                    Nome Completo
+                </label>
+
+                <input
+                    type="text"
+                    id="nome"
+                    name="nome"
+                    required>
+
+                <label for="email">
+                    E-mail
+                </label>
+
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    required>
+
+                <label for="telefone">
+                    Telefone
+                </label>
+
+                <input
+                    type="tel"
+                    id="telefone"
+                    name="telefone"
+                    required>
+
+                <label for="tipoProjeto">
+                    Tipo de Projeto
+                </label>
+
+                <select
+                    id="tipoProjeto"
+                    name="tipoProjeto"
+                    required>
+
+                    <option value="">
+                        Selecione uma opção
+                    </option>
+
+                    <option value="Decoracao">
+                        Decoração
+                    </option>
+
+                    <option value="Organizacao">
+                        Organização
+                    </option>
+
+                    <option value="Prototipo">
+                        Protótipo
+                    </option>
+
+                    <option value="Personalizado">
+                        Personalizado
+                    </option>
+
+                </select>
+
+                <label for="material">
+                    Material Desejado
+                </label>
+
+                <select
+                    id="material"
+                    name="material">
+
+                    <option value="PLA">
+                        PLA
+                    </option>
+
+                    <option value="PETG">
+                        PETG
+                    </option>
+
+                    <option value="Resina">
+                        Resina
+                    </option>
+
+                </select>
+
+                <label for="cor">
+                    Cor Principal
+                </label>
+
+                <input
+                    type="text"
+                    id="cor"
+                    name="cor"
+                    placeholder="Ex.: Preto, Branco, Azul">
+
+                <label for="descricao">
+                    Descrição do Projeto
+                </label>
+
+                <textarea
+                    id="descricao"
+                    name="descricao"
+                    rows="6"
+                    required
+                    placeholder="Descreva seu projeto..."></textarea>
+
+                <label for="prazo">
+                    Prazo Desejado
+                </label>
+
+                <input
+                    type="date"
+                    id="prazo"
+                    name="prazo">
+
+                <input
+                    type="submit"
+                    value="Enviar Solicitação">
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>
+            © <span id="currentyear"></span>
+            JJ Impressão 3D
+        </p>
+
+        <p id="lastModified"></p>
+
+        <p>
+            Projeto Final • WDD 231
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

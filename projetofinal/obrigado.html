@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Solicitação Recebida | JJ Impressão 3D</title>
+
+    <meta name="description"
+          content="Confirmação do envio do orçamento.">
+
+    <link rel="icon" href="favicon.ico">
+
+    <style>
+
+        :root {
+            --cor-primaria: #0f172a;
+            --cor-secundaria: #2563eb;
+            --cor-destaque: #22c55e;
+
+            --cor-fundo: #f8fafc;
+            --cor-card: #ffffff;
+
+            --cor-texto: #334155;
+            --cor-claro: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+
+            background-color: var(--cor-fundo);
+
+            color: var(--cor-texto);
+
+            min-height: 100vh;
+
+            display: flex;
+            flex-direction: column;
+        }
+
+        header {
+            background-color: var(--cor-primaria);
+
+            color: var(--cor-claro);
+
+            text-align: center;
+
+            padding: 1rem;
+        }
+
+        main {
+            flex: 1;
+
+            display: flex;
+
+            justify-content: center;
+
+            align-items: center;
+
+            padding: 2rem;
+        }
+
+        .resposta-card {
+
+            background-color: var(--cor-card);
+
+            max-width: 800px;
+
+            width: 100%;
+
+            padding: 2rem;
+
+            border-radius: 10px;
+
+            box-shadow:
+                0 2px 8px rgba(0,0,0,.12);
+        }
+
+        .resposta-card h2 {
+
+            color: var(--cor-secundaria);
+
+            margin-bottom: 1.5rem;
+        }
+
+        .dados {
+
+            display: grid;
+
+            gap: 1rem;
+        }
+
+        .item {
+            padding: 1rem;
+
+            background-color: #f1f5f9;
+
+            border-radius: 8px;
+        }
+
+        .item strong {
+            color: var(--cor-primaria);
+        }
+
+        .voltar {
+
+            display: inline-block;
+
+            margin-top: 2rem;
+
+            text-decoration: none;
+
+            background-color:
+                var(--cor-secundaria);
+
+            color: white;
+
+            padding: 1rem 1.5rem;
+
+            border-radius: 8px;
+        }
+
+        .voltar:hover {
+            filter: brightness(.9);
+        }
+
+        footer {
+            background-color:
+                var(--cor-primaria);
+
+            color: white;
+
+            text-align: center;
+
+            padding: 1rem;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+
+        <h1>
+            JJ Impressão 3D
+        </h1>
+
+    </header>
+
+    <main>
+
+        <section class="resposta-card">
+
+            <h2>
+                Solicitação Recebida!
+            </h2>
+
+            <p>
+                Obrigado pelo seu contato.
+                Recebemos os dados abaixo:
+            </p>
+
+            <div class="dados">
+
+                <div class="item">
+                    <strong>Nome:</strong>
+                    <span id="nome"></span>
+                </div>
+
+                <div class="item">
+                    <strong>E-mail:</strong>
+                    <span id="email"></span>
+                </div>
+
+                <div class="item">
+                    <strong>Telefone:</strong>
+                    <span id="telefone"></span>
+                </div>
+
+                <div class="item">
+                    <strong>Tipo de Projeto:</strong>
+                    <span id="tipoProjeto"></span>
+                </div>
+
+                <div class="item">
+                    <strong>Material:</strong>
+                    <span id="material"></span>
+                </div>
+
+                <div class="item">
+                    <strong>Cor:</strong>
+                    <span id="cor"></span>
+                </div>
+
+                <div class="item">
+                    <strong>Prazo:</strong>
+                    <span id="prazo"></span>
+                </div>
+
+                <div class="item">
+                    <strong>Descrição:</strong>
+                    <span id="descricao"></span>
+                </div>
+
+            </div>
+
+            <a href="index.html"
+               class="voltar">
+
+                Voltar ao Site
+
+            </a>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>
+            Projeto Final • WDD 231
+        </p>
+
+    </footer>
+
+    <script>
+
+        const parametros =
+            new URLSearchParams(
+                window.location.search
+            );
+
+        document.getElementById("nome")
+            .textContent =
+            parametros.get("nome");
+
+        document.getElementById("email")
+            .textContent =
+            parametros.get("email");
+
+        document.getElementById("telefone")
+            .textContent =
+            parametros.get("telefone");
+
+        document.getElementById("tipoProjeto")
+            .textContent =
+            parametros.get("tipoProjeto");
+
+        document.getElementById("material")
+            .textContent =
+            parametros.get("material");
+
+        document.getElementById("cor")
+            .textContent =
+            parametros.get("cor");
+
+        document.getElementById("prazo")
+            .textContent =
+            parametros.get("prazo");
+
+        document.getElementById("descricao")
+            .textContent =
+            parametros.get("descricao");
+
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,254 @@
+/* =========================
+   VARIÁVEIS
+========================= */
+
+:root {
+    --cor-primaria: #0f172a;
+    --cor-secundaria: #2563eb;
+    --cor-destaque: #22c55e;
+
+    --cor-fundo: #f8fafc;
+    --cor-card: #ffffff;
+
+    --cor-texto: #334155;
+    --cor-texto-claro: #ffffff;
+
+    --sombra-card: 0 2px 8px rgba(0, 0, 0, 0.12);
+
+    --raio: 10px;
+}
+
+/* =========================
+   RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* =========================
+   BODY
+========================= */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    min-height: 100vh;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+header {
+    background-color: var(--cor-primaria);
+    color: var(--cor-texto-claro);
+    padding: 1rem;
+}
+
+.logo-container {
+    text-align: center;
+}
+
+.logo-container h1 {
+    font-size: 2rem;
+}
+
+/* =========================
+   MENU
+========================= */
+
+.navigation {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 1rem;
+    flex-wrap: wrap;
+}
+
+.navigation a {
+    text-decoration: none;
+    color: var(--cor-texto-claro);
+
+    padding: 0.75rem 1rem;
+
+    border-radius: var(--raio);
+
+    transition: 0.3s;
+}
+
+.navigation a:hover,
+.navigation a.active {
+    background-color: var(--cor-destaque);
+    color: var(--cor-texto-claro);
+    font-weight: bold;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero-formulario {
+    text-align: center;
+    padding: 3rem 1rem;
+}
+
+.hero-formulario h2 {
+    color: var(--cor-primaria);
+    margin-bottom: 1rem;
+}
+
+/* =========================
+   FORMULÁRIO
+========================= */
+
+.formulario-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+form {
+    background-color: var(--cor-card);
+
+    padding: 2rem;
+
+    border-radius: var(--raio);
+
+    box-shadow: var(--sombra-card);
+
+    display: grid;
+    gap: 1rem;
+}
+
+label {
+    font-weight: bold;
+}
+
+input,
+select,
+textarea {
+    padding: 0.8rem;
+
+    border: 1px solid #cbd5e1;
+
+    border-radius: var(--raio);
+
+    font-size: 1rem;
+}
+
+textarea {
+    resize: vertical;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid var(--cor-secundaria);
+    border-color: var(--cor-secundaria);
+}
+
+input[type="submit"] {
+    border: none;
+
+    background-color: var(--cor-secundaria);
+
+    color: white;
+
+    cursor: pointer;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+input[type="submit"]:hover {
+    filter: brightness(0.9);
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background-color: var(--cor-primaria);
+
+    color: var(--cor-texto-claro);
+
+    text-align: center;
+
+    padding: 1.5rem;
+
+    margin-top: 2rem;
+}
+
+footer p {
+    margin: .5rem 0;
+}
+
+/* =========================
+   MOBILE FIRST
+========================= */
+
+.formulario-container {
+    width: 100%;
+    padding: 1rem;
+}
+
+form {
+    width: 100%;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media screen and (min-width: 768px) {
+
+    .formulario-container {
+        max-width: 700px;
+        margin: 0 auto;
+    }
+
+    form {
+        padding: 2rem;
+    }
+}
+
+/* =========================
+   DESKTOP
+========================= */
+
+@media screen and (min-width: 1024px) {
+
+    .formulario-container {
+        max-width: 800px;
+    }
+
+    form {
+        display: grid;
+        gap: 1rem;
+    }
+
+    input[type="submit"] {
+        max-width: 250px;
+        justify-self: center;
+    }
+}
+
+input,
+select,
+textarea {
+    font-size: 16px;
+}
+

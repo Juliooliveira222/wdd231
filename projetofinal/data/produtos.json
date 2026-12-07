@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "nome": "Suporte para Controle Gamer",
+    "categoria": "Organização",
+    "material": "PLA",
+    "preco": 25.90,
+    "cor": "Preto",
+    "imagem": "imagens/suporte.png",
+    "descricao": "Suporte compacto para organizar controles de videogame."
+  },
+  {
+    "id": 2,
+    "nome": "Porta Celular de Mesa",
+    "categoria": "Organização",
+    "material": "PLA",
+    "preco": 18.90,
+    "cor": "Branco",
+    "imagem": "imagens/suportemesa.png",
+    "descricao": "Suporte para celular ideal para trabalho e estudos."
+  },
+  {
+    "id": 3,
+    "nome": "Organizador de Cabos",
+    "categoria": "Organização",
+    "material": "PLA",
+    "preco": 12.90,
+    "cor": "Preto",
+    "imagem": "imagens/organizadordecabos.png",
+    "descricao": "Mantém cabos organizados e evita emaranhados."
+  },
+  {
+    "id": 4,
+    "nome": "Suporte para Headset",
+    "categoria": "Organização",
+    "material": "PLA",
+    "preco": 32.90,
+    "cor": "Cinza",
+    "imagem": "imagens/suporteparafone.png",
+    "descricao": "Suporte resistente para fones de ouvido."
+  },
+  {
+    "id": 5,
+    "nome": "Porta Canetas Geométrico",
+    "categoria": "Escritório",
+    "material": "PLA",
+    "preco": 19.90,
+    "cor": "Azul",
+    "imagem": "imagens/organizadordecanetas.png",
+    "descricao": "Design moderno para organização da mesa."
+  },
+  {
+    "id": 6,
+    "nome": "Vaso Decorativo Hexagonal",
+    "categoria": "Decoração",
+    "material": "PLA",
+    "preco": 34.90,
+    "cor": "Branco",
+    "imagem": "imagens/vasodecorativos.png",
+    "descricao": "Vaso decorativo para ambientes residenciais."
+  },
+  {
+    "id": 7,
+    "nome": "Porta Copos Personalizado",
+    "categoria": "Decoração",
+    "material": "PLA",
+    "preco": 15.90,
+    "cor": "Preto",
+    "imagem": "imagens/portacopos.png",
+    "descricao": "Porta copos resistente com design personalizado."
+  },
+  {
+    "id": 8,
+    "nome": "Nome Decorativo Personalizado",
+    "categoria": "Personalizados",
+    "material": "PLA",
+    "preco": 45.90,
+    "cor": "Branco",
+    "imagem": "imagens/nomedecorativo.png",
+    "descricao": "Nome personalizado para decoração de ambientes."
+  },
+  {
+    "id": 9,
+    "nome": "Miniatura Dragão Articulado",
+    "categoria": "Colecionáveis",
+    "material": "PLA",
+    "preco": 49.90,
+    "cor": "Verde",
+    "imagem": "imagens/dragaoarticulado.png",
+    "descricao": "Peça articulada ideal para colecionadores."
+  },
+  {
+    "id": 10,
+    "nome": "Chaveiro Personalizado",
+    "categoria": "Personalizados",
+    "material": "PLA",
+    "preco": 9.90,
+    "cor": "Vermelho",
+    "imagem": "imagens/chaveiropersonalizado.png",
+    "descricao": "Chaveiro com nomes ou logotipos personalizados."
+  },
+  {
+    "id": 11,
+    "nome": "Suporte para Tablet",
+    "categoria": "Organização",
+    "material": "PLA",
+    "preco": 29.90,
+    "cor": "Preto",
+    "imagem": "imagens/suporteparatablet.png",
+    "descricao": "Suporte ajustável para tablets."
+  },
+  {
+    "id": 12,
+    "nome": "Porta Retrato Moderno",
+    "categoria": "Decoração",
+    "material": "PLA",
+    "preco": 24.90,
+    "cor": "Branco",
+    "imagem": "imagens/portaretrato.png",
+    "descricao": "Porta retrato com design contemporâneo."
+  },
+  {
+    "id": 13,
+    "nome": "Gancho Multiuso",
+    "categoria": "Casa",
+    "material": "PETG",
+    "preco": 11.90,
+    "cor": "Preto",
+    "imagem": "imagens/ganchomultiuso.png",
+    "descricao": "Gancho resistente para uso doméstico."
+  },
+  {
+    "id": 14,
+    "nome": "Organizador de Mesa",
+    "categoria": "Escritório",
+    "material": "PLA",
+    "preco": 36.90,
+    "cor": "Cinza",
+    "imagem": "imagens/organizadordemesa.png",
+    "descricao": "Compartimentos para acessórios de escritório."
+  },
+  {
+    "id": 15,
+    "nome": "Miniatura Torre Eiffel",
+    "categoria": "Colecionáveis",
+    "material": "PLA",
+    "preco": 39.90,
+    "cor": "Branco",
+    "imagem": "imagens/torreeiffel.png",
+    "descricao": "Miniatura decorativa inspirada na Torre Eiffel."
+  }
+]

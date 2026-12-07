@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Catálogo | JJ Impressão 3D</title>
+
+    <meta name="description"
+        content="Conheça os produtos personalizados da JJ Impressão 3D.">
+
+    <link rel="icon" href="favicon.ico">
+
+    <link rel="stylesheet" href="estilos/home.css">
+    <link rel="stylesheet" href="estilos/catalogo.css">
+
+    <script type="module" src="scripts/catalogo.js"></script>
+</head>
+
+<body>
+
+    <header>
+
+        <div class="logo-container">
+            <h1>JJ Impressão 3D</h1>
+        </div>
+
+        <nav>
+
+            <button id="menu" aria-label="Abrir menu"></button>
+
+            <ul class="navigation">
+
+                <li>
+                    <a href="index.html">
+                        Início
+                    </a>
+                </li>
+
+                <li>
+                    <a href="catalogo.html" class="active">
+                        Catálogo
+                    </a>
+                </li>
+
+                <li>
+                    <a href="orcamento.html">
+                        Orçamento
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <main>
+
+        <section class="hero">
+
+            <h2>Nossos Produtos</h2>
+
+            <p>
+                Explore produtos criados com impressão 3D,
+                personalizados para organização, decoração
+                e uso profissional.
+            </p>
+
+        </section>
+
+        <!-- FILTROS -->
+
+        <section class="filtros">
+
+            <h3>Filtrar por Categoria</h3>
+
+            <div class="filtro-botoes">
+
+                <button data-category="Todos">
+                    Todos
+                </button>
+
+                <button data-category="Organização">
+                    Organização
+                </button>
+
+                <button data-category="Decoração">
+                    Decoração
+                </button>
+
+                <button data-category="Escritório">
+                    Escritório
+                </button>
+
+                <button data-category="Personalizados">
+                    Personalizados
+                </button>
+
+                <button data-category="Colecionáveis">
+                    Colecionáveis
+                </button>
+
+                <button data-category="Casa">
+                    Casa
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- FAVORITOS -->
+
+        <section class="favoritos-info">
+
+            <h3>
+                Produtos Favoritos
+            </h3>
+
+            <p id="contador-favoritos">
+                Você ainda não possui favoritos.
+            </p>
+
+        </section>
+
+        <!-- PRODUTOS -->
+
+        <section class="catalogo">
+
+            <div id="produtos-container">
+
+                <!--
+                Cards gerados pelo JavaScript
+                -->
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- MODAL -->
+
+    <dialog id="produtoModal">
+
+        <div id="modal-content">
+
+            <!--
+            Conteúdo carregado via JS
+            -->
+
+        </div>
+
+        <button id="fecharModal">
+            Fechar
+        </button>
+
+    </dialog>
+
+    <footer>
+
+        <p>
+            © <span id="currentyear"></span>
+            JJ Impressão 3D
+        </p>
+
+        <p id="lastModified"></p>
+
+        <p>
+            Projeto Final | WDD 231
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
