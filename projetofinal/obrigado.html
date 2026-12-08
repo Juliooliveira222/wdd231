@@ -3,147 +3,22 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Solicitação Recebida | JJ Impressão 3D</title>
 
-    <meta name="description"
-          content="Confirmação do envio do orçamento.">
+    <meta name="description" content="Confirmação do envio do orçamento.">
+    <meta name="author" content="Júlio Oliveira">
+    <meta property="og:title" content="JJ Impressão 3D | Transformando Ideias em Realidade">
+    <meta property="og:description" content="Produtos personalizados e soluções criativas em impressão 3D.">
+    <meta property="og:image" content="https://juliooliveira222.github.io/wdd231/projetofinal/imagens/hero-preview.jpeg">
+    <meta property="og:url" content="https://juliooliveira222.github.io/wdd231/projetofinal/index.html">
 
-    <link rel="icon" href="favicon.ico">
-
-    <style>
-
-        :root {
-            --cor-primaria: #0f172a;
-            --cor-secundaria: #2563eb;
-            --cor-destaque: #22c55e;
-
-            --cor-fundo: #f8fafc;
-            --cor-card: #ffffff;
-
-            --cor-texto: #334155;
-            --cor-claro: #ffffff;
-        }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: Arial, Helvetica, sans-serif;
-
-            background-color: var(--cor-fundo);
-
-            color: var(--cor-texto);
-
-            min-height: 100vh;
-
-            display: flex;
-            flex-direction: column;
-        }
-
-        header {
-            background-color: var(--cor-primaria);
-
-            color: var(--cor-claro);
-
-            text-align: center;
-
-            padding: 1rem;
-        }
-
-        main {
-            flex: 1;
-
-            display: flex;
-
-            justify-content: center;
-
-            align-items: center;
-
-            padding: 2rem;
-        }
-
-        .resposta-card {
-
-            background-color: var(--cor-card);
-
-            max-width: 800px;
-
-            width: 100%;
-
-            padding: 2rem;
-
-            border-radius: 10px;
-
-            box-shadow:
-                0 2px 8px rgba(0,0,0,.12);
-        }
-
-        .resposta-card h2 {
-
-            color: var(--cor-secundaria);
-
-            margin-bottom: 1.5rem;
-        }
-
-        .dados {
-
-            display: grid;
-
-            gap: 1rem;
-        }
-
-        .item {
-            padding: 1rem;
-
-            background-color: #f1f5f9;
-
-            border-radius: 8px;
-        }
-
-        .item strong {
-            color: var(--cor-primaria);
-        }
-
-        .voltar {
-
-            display: inline-block;
-
-            margin-top: 2rem;
-
-            text-decoration: none;
-
-            background-color:
-                var(--cor-secundaria);
-
-            color: white;
-
-            padding: 1rem 1.5rem;
-
-            border-radius: 8px;
-        }
-
-        .voltar:hover {
-            filter: brightness(.9);
-        }
-
-        footer {
-            background-color:
-                var(--cor-primaria);
-
-            color: white;
-
-            text-align: center;
-
-            padding: 1rem;
-        }
-
-    </style>
+    <link rel="icon" href="imagens/favicon.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilos/obrigado.css">
 
 </head>
 
@@ -215,7 +90,7 @@
             </div>
 
             <a href="index.html"
-               class="voltar">
+                class="voltar">
 
                 Voltar ao Site
 
@@ -240,37 +115,40 @@
                 window.location.search
             );
 
+        const obterValor = (campo) =>
+            parametros.get(campo) || "Não informado";
+
         document.getElementById("nome")
             .textContent =
-            parametros.get("nome");
+            obterValor("nome");
 
         document.getElementById("email")
             .textContent =
-            parametros.get("email");
+            obterValor("email");
 
         document.getElementById("telefone")
             .textContent =
-            parametros.get("telefone");
+            obterValor("telefone");
 
         document.getElementById("tipoProjeto")
             .textContent =
-            parametros.get("tipoProjeto");
+            obterValor("tipoProjeto");
 
         document.getElementById("material")
             .textContent =
-            parametros.get("material");
+            obterValor("material");
 
         document.getElementById("cor")
             .textContent =
-            parametros.get("cor");
+            obterValor("cor");
 
         document.getElementById("prazo")
             .textContent =
-            parametros.get("prazo");
+            obterValor("prazo");
 
         document.getElementById("descricao")
             .textContent =
-            parametros.get("descricao");
+            obterValor("descricao");
 
     </script>
 
