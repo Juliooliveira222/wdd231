@@ -170,9 +170,11 @@ function configurarBotoes() {
         });
 }
 
-fecharModal.addEventListener("click", () => {
-    modal.close();
-});
+if (fecharModal) {
+    fecharModal.addEventListener("click", () => {
+        modal.close();
+    });
+}
 
 // =======================
 // FAVORITOS
