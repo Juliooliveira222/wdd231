@@ -1,19 +1,20 @@
+/* =========================
+   VARIÁVEIS
+========================= */
+
 :root {
-    /* Cores principais */
     --cor-primaria: #0f172a;
     --cor-secundaria: #2563eb;
     --cor-destaque: #22c55e;
 
-    /* Cores de apoio */
     --cor-fundo: #f8fafc;
     --cor-card: #ffffff;
+
     --cor-texto: #334155;
     --cor-texto-claro: #ffffff;
 
-    /* Sombras */
     --sombra-card: 0 2px 8px rgba(0, 0, 0, 0.12);
 
-    /* Bordas */
     --raio: 10px;
 }
 
@@ -71,10 +72,10 @@ header {
 
 .navigation a {
     text-decoration: none;
-    color: white;
-    padding: .75rem 1rem;
-    border-radius: 5px;
-    transition: .3s;
+    color: var(--cor-texto-claro);
+    padding: 0.75rem 1rem;
+    border-radius: var(--raio);
+    transition: 0.3s;
 }
 
 .navigation a:hover,
@@ -89,28 +90,26 @@ header {
 ========================= */
 
 .hero {
-    background: linear-gradient(
-        rgba(31, 41, 55, 0.85),
-        rgba(31, 41, 55, 0.85)
-    );
-    
-    color: var(--cor-texto-claro);
-    text-align: center;
-    padding: 7rem 1rem;
-}
+    position: relative;
 
-.hero {
     background-image:
         linear-gradient(
-            rgba(15,23,42,.85),
-            rgba(15,23,42,.85)
+            rgba(15, 23, 42, 0.85),
+            rgba(15, 23, 42, 0.85)
         ),
         url("../imagens/hero.webp");
 
     background-size: cover;
     background-position: center;
+
+    color: var(--cor-texto-claro);
+
+    text-align: center;
+
+    padding: 7rem 1rem;
 }
 
+/* Imagem usada apenas para auditoria */
 .hero-auditoria {
     position: absolute;
 
@@ -124,6 +123,8 @@ header {
 
     clip: rect(0, 0, 0, 0);
 
+    white-space: nowrap;
+
     border: 0;
 }
 
@@ -135,12 +136,14 @@ header {
 .hero h2 {
     color: white;
     font-size: 3rem;
-    text-shadow: 2px 2px 8px rgba(0,0,0,.8);
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.8);
+    margin-bottom: 1rem;
 }
 
 .hero p {
     color: white;
-    text-shadow: 1px 1px 6px rgba(0,0,0,.8);
+    text-shadow: 1px 1px 6px rgba(0, 0, 0, 0.8);
+    margin-bottom: 2rem;
 }
 
 .hero-buttons {
@@ -157,17 +160,18 @@ header {
 .btn-secundario {
     text-decoration: none;
     padding: 1rem 1.5rem;
-    border-radius: 6px;
+    border-radius: var(--raio);
     font-weight: bold;
-    transition: .3s;
+    transition: 0.3s;
 }
 
 .btn-principal {
     background-color: var(--cor-destaque);
+    color: var(--cor-texto-claro);
 }
 
 .btn-principal:hover {
-    background-color: #eab308;
+    filter: brightness(0.9);
 }
 
 .btn-secundario {
@@ -215,17 +219,15 @@ header {
 }
 
 .servico-card {
-    background-color: white;
+    background-color: var(--cor-card);
     padding: 1.5rem;
-    border-radius: 10px;
-
-    box-shadow:
-        0 2px 8px rgba(0,0,0,.12);
+    border-radius: var(--raio);
+    box-shadow: var(--sombra-card);
 }
 
 .servico-card h3 {
-    margin-bottom: .75rem;
-    color: #2563eb;
+    margin-bottom: 0.75rem;
+    color: var(--cor-secundaria);
 }
 
 /* =========================
@@ -234,7 +236,7 @@ header {
 
 .destaques {
     padding: 3rem 1rem;
-    background-color: white;
+    background-color: var(--cor-card);
 }
 
 .destaques h2 {
@@ -248,17 +250,15 @@ header {
 }
 
 .destaque-card {
-    background-color: #f4f4f4;
+    background-color: var(--cor-fundo);
     padding: 1.5rem;
-    border-radius: 10px;
-
-    box-shadow:
-        0 2px 8px rgba(0,0,0,.10);
+    border-radius: var(--raio);
+    box-shadow: var(--sombra-card);
 }
 
 .destaque-card h3 {
-    color: #2563eb;
-    margin-bottom: .75rem;
+    color: var(--cor-secundaria);
+    margin-bottom: 0.75rem;
 }
 
 /* =========================
@@ -284,14 +284,14 @@ header {
 ========================= */
 
 footer {
-    background-color: #1f2937;
-    color: white;
+    background-color: var(--cor-primaria);
+    color: var(--cor-texto-claro);
     text-align: center;
     padding: 1.5rem;
 }
 
 footer p {
-    margin: .5rem 0;
+    margin: 0.5rem 0;
 }
 
 /* =========================
@@ -306,13 +306,11 @@ footer p {
     }
 
     .servicos-grid {
-        grid-template-columns:
-            repeat(2, 1fr);
+        grid-template-columns: repeat(2, 1fr);
     }
 
     .destaques-grid {
-        grid-template-columns:
-            repeat(3, 1fr);
+        grid-template-columns: repeat(3, 1fr);
     }
 }
 
@@ -323,14 +321,13 @@ footer p {
 @media screen and (min-width: 1024px) {
 
     .servicos-grid {
-        grid-template-columns:
-            repeat(4, 1fr);
+        grid-template-columns: repeat(4, 1fr);
     }
 
     .servico-card:hover,
     .destaque-card:hover {
         transform: translateY(-5px);
-        transition: .3s;
+        transition: 0.3s;
     }
 
     .hero h2 {
